@@ -1,0 +1,8 @@
+.DS_Store
+.idea
+dist
+.cache
+_fixture.txt
+fixture.txt
+.expected
+.tap
